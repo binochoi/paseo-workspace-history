@@ -1,6 +1,6 @@
 {
   "name": "paseo-workspace-history",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "scripts": {
     "typecheck": "tsc --noEmit"
   },
@@ -11,7 +11,7 @@
     "typescript": "^5.9.3",
     "zod": "^4.4.3"
   },
-  "description": "Move back and forward through the workspaces you visited with Cmd+Left and Cmd+Right.",
+  "description": "Move back and forward through visited workspaces with Cmd+Left and Cmd+Right.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -21,9 +21,12 @@
     "access": "public"
   },
   "files": [
-    "paseo-plugin.json",
     "LICENSE",
+    "OVERVIEW.ko.md",
+    "OVERVIEW.md",
+    "assets/",
+    "client/",
     "index.client.tsx",
-    "client/"
+    "paseo-plugin.json"
   ]
 }

@@ -4,5 +4,15 @@
   "requirements": {
     "paseo": ">=0.18.0"
   },
-  "description": "Move back and forward through the workspaces you visited with Cmd+Left and Cmd+Right."
+  "description": "Move back and forward through visited workspaces with Cmd+Left and Cmd+Right.",
+  "translations": {
+    "ko": {
+      "name": "워크스페이스 방문 기록",
+      "description": "Cmd+←, Cmd+→로 들렀던 워크스페이스를 오갑니다."
+    }
+  },
+  "media": [
+    "assets/screenshot.png",
+    "assets/demo.mp4"
+  ]
 }
